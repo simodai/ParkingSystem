@@ -1,0 +1,33 @@
+# Python 编译缓存
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE 配置
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# 虚拟环境
+venv/
+.venv/
+env/
+
+# 运行时数据（包含隐私信息，不提交）
+data/users.json
+data/vehicles.json
+data/records.json
+data/records/*.json
+data/reports/*.xlsx
+
+# EasyOCR 自动下载的模型（首次运行时下载，约 100MB）
+models/easyocr_models/
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 临时文件
+*.log
+*.tmp

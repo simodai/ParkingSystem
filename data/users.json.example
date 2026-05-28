@@ -1,0 +1,12 @@
+{
+  "admin": {
+    "password": "your_admin_password",
+    "role": "admin",
+    "name": "管理员"
+  },
+  "user": {
+    "password": "your_user_password",
+    "role": "user",
+    "name": "普通用户"
+  }
+}

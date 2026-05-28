@@ -1,0 +1,51 @@
+/* 全局背景：深紫色 */
+QWidget {
+	background-color: #2E2B5F;
+	color: #FFFFFF;
+	font-family: "Microsoft YaHei";
+	font-size: 16px;
+}
+
+/* 按钮：蓝紫色渐变或纯色，圆角 */
+QPushButton {
+	background-color: #5B4D9D;
+	color: white;
+	border: 1px solid #7F73D2;
+	border-radius: 8px;
+	padding: 8px 16px;
+	font-weight: bold;
+	font-size: 16px;
+}
+QPushButton:hover {
+	background-color: #4A90E2; /* 悬停变亮蓝 */
+	border: 1px solid #FFFFFF;
+}
+QPushButton:pressed {
+	background-color: #3A3275;
+}
+
+/* 输入框：白色背景，深色文字 */
+QLineEdit {
+	background-color: #FFFFFF;
+	color: #333333;
+	border: 2px solid #5B4D9D;
+	border-radius: 4px;
+	padding: 4px;
+	font-size: 16px;
+}
+
+/* 表格样式：白底黑字，头部紫色 */
+QTableWidget {
+	background-color: #FFFFFF;
+	color: #333333;
+	gridline-color: #CCCCCC;
+	selection-background-color: #4A90E2;
+	font-size: 16px;
+}
+QHeaderView::section {
+	background-color: #5B4D9D;
+	color: white;
+	padding: 5px;
+	border: 1px solid #2E2B5F;
+	font-size: 16px;
+}
